@@ -8,6 +8,8 @@ per redactar apunts, exercicis i resums didàctics en valencià amb MkDocs Mater
 - __`redaccio`__: guia d'estil per redactar, reescriure o revisar apunts.
     Claude l'utilitza automàticament quan es demana redactar o reescriure apunts,
     o es pot invocar amb `/apunts:redaccio`.
+- __`correccio-ortografica`__: criteris per corregir les paraules que marca el corrector
+    ortogràfic (`pyspelling`). Es pot invocar amb `/apunts:correccio-ortografica`.
 
 ## Instal·lació
 
