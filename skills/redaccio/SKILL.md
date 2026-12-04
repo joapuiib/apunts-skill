@@ -365,8 +365,27 @@ Si la imatge té versió clara i fosca, inclou totes dues:
 /// figure-caption | #figure-nom : Descripció amb `codi` si cal.
 ```
 
-Referencia les figures des del text amb el seu identificador, amb la sintaxi `[@figure-nom]`
-(plugin `xref`): genera automàticament el text «Figura N» i l'enllaç. No escrigues `[Figura 1](#figure-nom)`.
+Referencia les figures des del text amb el seu identificador. La sintaxi depén de si el projecte
+té activat el plugin `material-joapuiib/xref` en `mkdocs.yml` o `properdocs.yml`:
+
+- __Amb `xref`__: utilitza `[@figure-nom]`. El plugin genera automàticament el text «Figura N»
+    i l'enllaç, de manera que la numeració no s'ha de mantindre a mà. Funciona igual
+    amb les taules (`[@table-nom]`).
+- __Sense `xref`__: escriu l'enllaç amb el número a mà: `[Figura 1](#figure-nom)`.
+
+Comprova la configuració abans d'escriure la referència: sense el plugin, `[@figure-nom]` es mostra
+com a text literal.
+
+Si el plugin no està activat però el projecte utilitza el tema `mkdocs-material-joapuiib`
+(versió 4.3.0 o posterior), suggereix activar-lo, ja que el tema ja l'inclou. N'hi ha prou
+amb afegir-lo a la llista `plugins`:
+
+```yaml
+plugins:
+  - material-joapuiib/xref
+```
+
+No l'actives sense confirmació: mentre no s'active, utilitza la sintaxi sense `xref`.
 
 ## Enllaços
 
