@@ -200,13 +200,13 @@ ordre [-o | --opcio] <argument>
 - `[-o | --opcio]`: (opcional) què fa l'opció.
 - `<argument>`: què representa l'argument.
 
-!!! docs "Documentació oficial: [:octicons-link-external-16: `ordre`](https://...) – :simple-git: Git"
+!!! docs "Documentació oficial: [:lucide-external-link: `ordre`](https://...) – :simple-git: Git"
 ````
 
 Si l'admonició `docs` només té un enllaç, posa'l en el títol amb el format següent:
 
 ```markdown
-!!! docs "Documentació [oficial]: [:octicons-link-external-16: Títol](https://...) – Font"
+!!! docs "Documentació [oficial]: [:lucide-external-link: Títol](https://...) – Font"
 ```
 
 Afig _oficial_ només si l'enllaç apunta a la documentació oficial de la ferramenta o del tema.
@@ -219,8 +219,8 @@ Si un mateix apartat té diversos enllaços, utilitza un títol genèric i una l
 
 ````markdown
 !!! docs "Documentació oficial de :simple-git: Git"
-    - [:octicons-link-external-16: `ordre1`](https://...)
-    - [:octicons-link-external-16: `ordre2`](https://...)
+    - [:lucide-external-link: `ordre1`](https://...)
+    - [:lucide-external-link: `ordre2`](https://...)
 ````
 
 Quan hi ha diverses alternatives equivalents (terminal o entorn gràfic, diverses tècniques),
@@ -389,10 +389,10 @@ No l'actives sense confirmació: mentre no s'active, utilitza la sintaxi sense `
 
 ## Enllaços
 
-Marca els enllaços externs amb la icona `:octicons-link-external-16:` i indica la font al final:
+Marca els enllaços externs amb la icona `:lucide-external-link:` i indica la font al final:
 
 ```markdown
-[:octicons-link-external-16: Títol de l'article](https://...) – Nom de la font
+[:lucide-external-link: Títol de l'article](https://...) – Nom de la font
 ```
 
 Agrupa les lectures complementàries en una admonició `!!! info "Més informació"`.
@@ -403,8 +403,8 @@ mantín-lo com a apartat i escriu els enllaços com una llista normal, sense adm
 ```markdown
 ## Recursos
 
-- [:octicons-link-external-16: Use Case Diagrams](https://www.uml-diagrams.org/use-case-diagrams.html) – uml-diagrams.org
-- [:octicons-link-external-16: UML Use Case Diagram Tutorial](https://www.youtube.com/watch?v=zid-MVo7M-E) – Lucid Software
+- [:lucide-external-link: Use Case Diagrams](https://www.uml-diagrams.org/use-case-diagrams.html) – uml-diagrams.org
+- [:lucide-external-link: UML Use Case Diagram Tutorial](https://www.youtube.com/watch?v=zid-MVo7M-E) – Lucid Software
 ```
 
 Si un enllaç es repeteix o és molt llarg, utilitza enllaços de referència (`[text][ref]`)
@@ -444,7 +444,7 @@ amb una frase introductòria i una llista. El títol de l'apartat porta la icona
 en el color de les ampliacions:
 
 ```markdown
-### :material-rocket-launch-outline:{ style="color: var(--md-admonition-color--extension)" } Ampliacions
+### :lucide-rocket:{ style="color: var(--md-admonition-color--extension)" } Ampliacions
 
 Si has acabat els exercicis anteriors, pots aprofundir amb aquestes propostes:
 
